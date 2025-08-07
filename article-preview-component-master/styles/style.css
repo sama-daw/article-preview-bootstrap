@@ -1,0 +1,31 @@
+:root{
+ --VeryDarkGrayishBlue: hsl(217, 19%, 35%);
+--DesaturatedDarkBlue: hsl(214, 17%, 51%);
+--GrayishBlue: hsl(212, 23%, 69%);
+--LightGrayishBlue: hsl(210, 46%, 95%);  
+}
+
+body {
+  background-color: var(--LightGrayishBlue);
+   font-family: "Roboto", sans-serif;
+}
+.container{
+    background-color: rgb(246, 246, 246);;
+}
+.bg-image {
+  background-image: url('../article-preview-component-master/images/drawers.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 60vh;
+  
+}
+h2{
+color: var( --VeryDarkGrayishBlue);
+}
+span{
+  color: var( --VeryDarkGrayishBlue) ;
+}
+.icon-btn-custom {
+  background-color: var(--DesaturatedDarkBlue);
+}
+
